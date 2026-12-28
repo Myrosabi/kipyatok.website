@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e0f">
+  <title>KIPYATOK — Пробуждение | Скачать бета-версию</title>
+  <meta name="description" content="Психологический хоррор от первого лица в пустой школе. Посмотрите трейлер KIPYATOK и скачайте бету для Windows или Android.">
+  <meta property="og:image" content="https://myrosabi.github.io/kipyatok-website/media/corridor.webp">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 3.5 21 12 6 20.5Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></symbol>
+  </svg>
+  <header>
+    <a class="brand" href="#home"><img src="mark.svg" alt="" width="34" height="38">KIPYATOK</a>
+    <nav id="navigation" aria-label="Основное меню">
+      <a href="#about">Об игре</a>
+      <button data-film>Трейлер</button>
+      <a href="#gallery">Галерея</a>
+      <a href="#beta">Скачать</a>
+    </nav>
+    <button id="sound" aria-label="Музыка" aria-pressed="false">
+      <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
+      <span id="sound-label">Звук выкл.</span>
+    </button>
+    <audio loop preload="none" src="media/theme.mp3"></audio>
+    <button id="menu" aria-label="Меню" aria-controls="navigation" aria-expanded="false"></button>
+  </header>
+  <main>
+    <section id="home" aria-label="KIPYATOK">
+      <div class="scenery" aria-hidden="true">
+        <img class="active" src="media/corridor.webp" data-place="Коридор" fetchpriority="high" alt="">
+        <img src="media/night.webp" data-place="Кабинет 208" alt="">
+        <img src="media/sky.webp" data-place="Кабинет 209" alt="">
+      </div>
+      <div class="dust" aria-hidden="true"></div>
+      <div class="hero">
+        <p class="genre">Психологический хоррор</p>
+        <h1><img src="media/title.webp" alt="KIPYATOK" fetchpriority="high"></h1>
+        <div class="actions">
+          <a class="btn red" href="#beta"><svg><use href="#download"/></svg>Скачать игру</a>
+          <button class="btn" data-film><svg><use href="#play"/></svg>Смотреть трейлер</button>
+        </div>
+      </div>
+      <div class="camera" aria-live="polite"><span>CAM 01</span><b>Коридор</b></div>
+      <a class="scroll" href="#about" aria-label="Листать к описанию игры"><span></span></a>
+      <div class="controls">
+        <button class="circle prev" aria-label="Предыдущая камера"><svg><use href="#arrow"/></svg></button>
+        <button class="circle next" aria-label="Следующая камера"><svg><use href="#arrow"/></svg></button>
+      </div>
+    </section>
+    <section id="about">
+      <div class="story">
+        <div class="classroom">
+          <img src="media/day.webp" alt="Кабинет физики днём" loading="lazy">
+          <img class="night" src="media/night.webp" alt="Кабинет физики ночью" loading="lazy">
+        </div>
+        <div class="copy">
+          <p class="label">Кабинет 208</p>
+          <h2>Пробуждение</h2>
+          <p>Ты открываешь глаза за партой. Класс пуст. За окнами гремит гроза, а на учительском столе лежит фонарик.</p>
+          <p>Возьми его. В конце коридора, у выхода, кто-то стоит.</p>
+          <button data-film class="watch"><span class="circle"><svg><use href="#play"/></svg></span>Смотреть трейлер <small>00:26</small></button>
+        </div>
+      </div>
+    </section>
+    <section id="gallery">
+      <h2>Кадры из игры</h2>
+      <div class="shots">
+        <a href="media/windows.webp"><img src="media/windows.webp" alt="Вид из окон класса" loading="lazy"></a>
+        <a href="media/desk.webp"><img src="media/desk.webp" alt="Учительский стол" loading="lazy"></a>
+        <a href="media/corridor.webp"><img src="media/corridor.webp" alt="Ночной коридор" loading="lazy"></a>
+        <a href="media/door.webp"><img src="media/door.webp" alt="Дверь в кабинет 209" loading="lazy"></a>
+        <a href="media/meeting.webp"><img src="media/meeting.webp" alt="У доски в кабинете астрономии" loading="lazy"></a>
+        <a href="media/sphere.webp"><img src="media/sphere.webp" alt="Армиллярная сфера" loading="lazy"></a>
+      </div>
+    </section>
+    <section id="beta">
+      <img class="backdrop" src="media/sky.webp" loading="lazy" alt="">
+      <p class="label">Бета-версия 209</p>
+      <h2>Скачать игру</h2>
+      <div class="actions">
+        <a class="btn red" href="https://github.com/Myrosabi/kipyatok-website/releases/download/beta-209/KIPYATOK-209-Windows.zip">
+          <svg><use href="#download"/></svg>Windows <small>ZIP · 86 МБ</small>
+        </a>
+        <a class="btn" href="https://github.com/Myrosabi/kipyatok-website/releases/download/beta-209/KIPYATOK-209.apk">
+          <svg><use href="#download"/></svg>Android <small>APK · 69 МБ</small>
+        </a>
+      </div>
+      <p>В ночной сцене есть вспышки молний.</p>
+      <a class="archive" href="https://github.com/Myrosabi/kipyatok-website/releases">Все версии и изменения ↗</a>
+    </section>
+  </main>
+  <footer>
+    <span>© Myrosabi и Мудрое Дерево</span>
+    <a href="https://github.com/Myrosabi/kipyatok-website/issues/new">Сообщить об ошибке ↗</a>
+    <a href="#home">Наверх ↑</a>
+  </footer>
+  <dialog id="viewer" aria-label="Просмотр кадров и трейлера">
+    <button class="circle close" aria-label="Закрыть"><svg><use href="#cross"/></svg></button>
+    <video src="media/trailer.mp4" controls playsinline preload="none" poster="media/corridor.webp" aria-label="Трейлер KIPYATOK"></video>
+    <figure>
+      <img alt="">
+      <figcaption></figcaption>
+      <button class="circle prev" aria-label="Предыдущий кадр"><svg><use href="#arrow"/></svg></button>
+      <button class="circle next" aria-label="Следующий кадр"><svg><use href="#arrow"/></svg></button>
+    </figure>
+  </dialog>
+</body>
+</html>
