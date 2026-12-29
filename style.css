@@ -290,3 +290,10 @@ figure .next { right: 12px }
   #about { height: auto }
   .copy { transform: none }
 }
+
+#beta .changes { width: min(100%, 620px); margin: 32px auto 0; text-align: left; line-height: 1.55 }
+.changes summary { cursor: pointer; font-size: 19px; font-weight: 600 }
+#beta .changes p, .changes ul { margin: 14px 0 0; color: #d3dada; font-size: 16px }
+.changes ul { padding-left: 1.2em }
+.changes li + li { margin-top: 8px }
+.changes li::marker { color: #ff7468 }
