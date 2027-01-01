@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090e0f">
   <title>KIPYATOK — Пробуждение | Скачать бета-версию</title>
-  <meta name="description" content="Психологический хоррор от первого лица в пустой школе. Посмотрите трейлер KIPYATOK и скачайте бету для Windows или Android.">
+  <meta name="description" content="Психологический хоррор от первого лица в пустой школе. Скачайте бету KIPYATOK для Windows, Android, iPhone или iPad. Инструкции по установке IPA.">
   <meta property="og:image" content="https://myrosabi.github.io/kipyatok.website/media/corridor.webp">
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="style.css">
@@ -93,7 +93,11 @@
         <a class="btn" href="https://github.com/Myrosabi/kipyatok.website/releases/download/beta-stage3/KIPYATOK-Stage3.apk">
           <svg><use href="#download"/></svg>Android <small>APK · 138 МБ</small>
         </a>
+        <a class="btn" href="https://github.com/Myrosabi/kipyatok.website/releases/download/beta-stage3/KIPYATOK-Stage3.ipa">
+          <svg><use href="#download"/></svg>iOS <small>IPA · 141 МБ</small>
+        </a>
       </div>
+      <a class="ios-help" href="#ios">Как установить на iPhone и iPad ↓</a>
       <details class="changes" open>
         <summary>Что нового в версии 0.3.0</summary>
         <p>Путь из кабинета физики в 209 стал опаснее. В темноте следите за зарядом фонаря и состоянием героя.</p>
@@ -106,8 +110,29 @@
         <p>На ПК нажмите I для инвентаря, J для заданий и M для карты. На телефоне используйте кнопки «Вещи» и «Цели».</p>
       </details>
       <aside id="ios" aria-labelledby="ios-title">
-        <h3 id="ios-title">iPhone и iPad</h3>
-        <p>Версия для iOS в разработке. Установить игру на iPhone или iPad пока нельзя.</p>
+        <h3 id="ios-title">Установка на iPhone и iPad</h3>
+        <p>iOS или iPadOS 16 и новее. Для установки нужно подписать файл <a href="https://github.com/Myrosabi/kipyatok.website/releases/download/beta-stage3/KIPYATOK-Stage3.ipa">KIPYATOK-Stage3.ipa</a>. На устройстве эту сборку пока не проверяли.</p>
+        <details open>
+          <summary>С компьютером · Sideloadly</summary>
+          <ol>
+            <li>На Windows или Mac скачайте IPA по ссылке выше и установите <a href="https://sideloadly.io/">Sideloadly</a> с сайта разработчика. Оставьте IPA в исходном виде.</li>
+            <li>Подключите устройство кабелем, разблокируйте экран и подтвердите доверие к своему компьютеру.</li>
+            <li>Выберите устройство в Sideloadly, перетащите IPA в окно программы и укажите свой Apple Account. Нажмите <b>Start</b> и завершите вход, если появится запрос. Дождитесь сообщения <b>Done</b>.</li>
+            <li>Если iOS сообщает о недоверенном разработчике, откройте «Настройки → Основные → VPN и управление устройством». Подтвердите доверие только к профилю своего аккаунта.</li>
+            <li>Если требуется режим разработчика, откройте «Настройки → Конфиденциальность и безопасность → Режим разработчика». Включите его, перезагрузите устройство и подтвердите выбор. Откройте KIPYATOK.</li>
+          </ol>
+          <p>С бесплатным аккаунтом подпись действует 7 дней. Для продления повторите установку с тем же аккаунтом. Сохраните резервную копию данных перед обновлением. <a href="https://sideloadly.io/faq.html">Помощь Sideloadly ↗</a></p>
+        </details>
+        <details>
+          <summary>Без компьютера · со своим сертификатом</summary>
+          <p>Этот способ подходит, если на устройстве уже настроено приложение для подписи, например <a href="https://github.com/khcrysalis/Feather">Feather</a>, и есть действующий сертификат разработчика с профилем, который разрешает установку на этом устройстве.</p>
+          <ol>
+            <li>Откройте эту страницу в Safari, скачайте IPA и найдите его в «Файлы → Загрузки».</li>
+            <li>В приложении для подписи импортируйте IPA из «Файлов». Выберите свой сертификат и подходящий профиль.</li>
+            <li>Подпишите игру, затем выберите установку и подтвердите её в iOS. После появления значка откройте KIPYATOK.</li>
+          </ol>
+          <p>Если ничего из этого ещё нет, проще воспользоваться Sideloadly. Safari сам по себе только скачает файл. Для <a href="https://faq.altstore.io/altstore-classic/altserver">AltStore Classic</a> нужен компьютер с AltServer даже при установке по Wi-Fi. Приглашения в TestFlight для этой версии нет.</p>
+        </details>
       </aside>
       <p>Windows x64 · Распакуйте ZIP и запустите KIPYATOK.exe.<br>Android 8.0+ · ARM64 · Тестовая подпись. На телефоне пока не проверено.<br>В ночной сцене есть вспышки молний.</p>
       <a class="archive" href="https://github.com/Myrosabi/kipyatok.website/releases">Все версии и изменения ↗</a>

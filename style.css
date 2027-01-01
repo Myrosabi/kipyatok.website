@@ -216,9 +216,18 @@ h2 { font-size: clamp(42px,5.6vw,104px); letter-spacing: -.055em; line-height: 1
 #beta { text-align: center; min-height: 82svh; align-content: center; padding: 110px 20px }
 .backdrop { opacity: .43; mask-image: linear-gradient(transparent,black 30%,black 72%,transparent) }
 #beta p:not(.label) { margin: 24px 0 34px; font-size: 14px; color: #c5cbcb }
-#ios { margin: 28px auto 0; width: min(100%, 500px); border-block: 1px solid #ffffff30; padding: 18px 12px; scroll-margin-top: 100px }
-#ios h3 { margin: 0; font-size: 18px; font-weight: 600 }
-#beta #ios p { margin: 8px auto 0; max-width: 39ch; line-height: 1.55; text-wrap: balance }
+#beta .actions { flex-wrap: wrap }
+#beta .ios-help, #ios a { text-decoration: underline; text-underline-offset: 4px; color: #ffaba3 }
+#beta .ios-help { display: inline-block; margin: 18px auto 0; font-size: 15px }
+#ios { margin: 36px auto 0; width: min(100%, 620px); text-align: left; scroll-margin-top: 100px; overflow-wrap: anywhere }
+#ios h3 { margin: 0; font-size: 23px; font-weight: 600 }
+#beta #ios p { margin: 12px 0 18px; line-height: 1.6; font-size: 16px }
+#ios details { border-top: 1px solid #ffffff30; line-height: 1.55 }
+#ios details:last-child { border-bottom: 1px solid #ffffff30 }
+#ios summary { cursor: pointer; font-size: 17px; padding: 16px 0; font-weight: 600 }
+#ios summary::marker, #ios li::marker { color: #ff7468 }
+#ios ol { padding-left: 1.55em; margin: 0 0 18px; color: #d3dada }
+#ios li + li { margin-top: 12px }
 .btn small { letter-spacing: 0; font-size: 12px }
 .archive { font-size: 15px; text-decoration: underline; text-underline-offset: 6px }
 footer { border-top: 1px solid #fff2; padding-block: 36px; color: #b2bfbd; font-size: 14px }
